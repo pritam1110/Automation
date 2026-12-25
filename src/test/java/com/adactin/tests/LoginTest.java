@@ -11,7 +11,6 @@ public class LoginTest extends BaseTest {
     public void verifyLoginPageTitle() {
         LoginPage loginPage = new LoginPage(getDriver());
         String title = loginPage.getPageTitle();
-        System.out.println("Hello Jenkins");
         Assert.assertTrue(title.contains("Adactin.com - Hotel Reservation System"), "Page title mismatch! Actual title: " + title);
     }
 
