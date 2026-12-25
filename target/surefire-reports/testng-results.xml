@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-14T13:34:09 IST" name="Surefire suite" finished-at="2026-11-14T13:34:24 IST" duration-ms="14830">
+  <suite started-at="2026-12-25T12:33:51 IST" name="Surefire suite" finished-at="2026-12-25T12:34:03 IST" duration-ms="12119">
     <groups>
-      <group name="regression">
-        <method signature="LoginTest.verifyInvalidLogin()[pri:3, instance:com.adactin.tests.LoginTest@12b0404f]" name="verifyInvalidLogin" class="com.adactin.tests.LoginTest"/>
-      </group> <!-- regression -->
       <group name="smoke">
-        <method signature="LoginTest.verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@12b0404f]" name="verifyLoginPageTitle" class="com.adactin.tests.LoginTest"/>
-        <method signature="LoginTest.verifyLoginFields()[pri:2, instance:com.adactin.tests.LoginTest@12b0404f]" name="verifyLoginFields" class="com.adactin.tests.LoginTest"/>
+        <method signature="LoginTest.verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@279ad2e3]" name="verifyLoginPageTitle" class="com.adactin.tests.LoginTest"/>
       </group> <!-- smoke -->
       <group name="sanity">
-        <method signature="LoginTest.verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@12b0404f]" name="verifyLoginPageTitle" class="com.adactin.tests.LoginTest"/>
+        <method signature="LoginTest.verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@279ad2e3]" name="verifyLoginPageTitle" class="com.adactin.tests.LoginTest"/>
       </group> <!-- sanity -->
     </groups>
-    <test started-at="2026-11-14T13:34:09 IST" name="Surefire test" finished-at="2026-11-14T13:34:24 IST" duration-ms="14830">
+    <test started-at="2026-12-25T12:33:51 IST" name="Surefire test" finished-at="2026-12-25T12:34:03 IST" duration-ms="12119">
       <class name="com.adactin.tests.LoginTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:09 IST" name="setUp" finished-at="2026-11-14T13:34:17 IST" duration-ms="8309" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.adactin.tests.LoginTest@279ad2e3]" started-at="2026-12-25T12:33:51 IST" name="setUp" finished-at="2026-12-25T12:34:03 IST" duration-ms="11856" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -28,49 +24,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:17 IST" name="verifyLoginPageTitle" finished-at="2026-11-14T13:34:17 IST" duration-ms="20" status="PASS">
+        <test-method signature="verifyLoginPageTitle()[pri:1, instance:com.adactin.tests.LoginTest@279ad2e3]" started-at="2026-12-25T12:34:03 IST" name="verifyLoginPageTitle" finished-at="2026-12-25T12:34:03 IST" duration-ms="21" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyLoginPageTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:17 IST" name="tearDown" finished-at="2026-11-14T13:34:18 IST" duration-ms="156" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:18 IST" name="setUp" finished-at="2026-11-14T13:34:20 IST" duration-ms="2657" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="verifyLoginFields()[pri:2, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:20 IST" name="verifyLoginFields" finished-at="2026-11-14T13:34:20 IST" duration-ms="65" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyLoginFields -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:20 IST" name="tearDown" finished-at="2026-11-14T13:34:20 IST" duration-ms="137" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:20 IST" name="setUp" finished-at="2026-11-14T13:34:23 IST" duration-ms="2667" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="verifyInvalidLogin()[pri:3, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:23 IST" name="verifyInvalidLogin" finished-at="2026-11-14T13:34:24 IST" duration-ms="627" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyInvalidLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adactin.tests.LoginTest@12b0404f]" started-at="2026-11-14T13:34:24 IST" name="tearDown" finished-at="2026-11-14T13:34:24 IST" duration-ms="155" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.adactin.tests.LoginTest@279ad2e3]" started-at="2026-12-25T12:34:03 IST" name="tearDown" finished-at="2026-12-25T12:34:03 IST" duration-ms="210" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
